@@ -1,0 +1,169 @@
+# Mohamed-Sidhan-cp
+My first website
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed Sidhan C.P - Portfolio</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    body{
+        background:linear-gradient(135deg,#0f172a,#1e293b);
+        color:white;
+        line-height:1.6;
+    }
+
+    header{
+        text-align:center;
+        padding:60px 20px;
+    }
+
+    header h1{
+        font-size:3rem;
+        margin-bottom:10px;
+    }
+
+    header p{
+        font-size:1.2rem;
+        color:#cbd5e1;
+    }
+
+    section{
+        max-width:900px;
+        margin:auto;
+        padding:30px;
+    }
+
+    .card{
+        background:rgba(255,255,255,0.08);
+        padding:25px;
+        margin-bottom:20px;
+        border-radius:15px;
+        backdrop-filter:blur(10px);
+        transition:0.3s;
+    }
+
+    .card:hover{
+        transform:translateY(-5px);
+    }
+
+    h2{
+        color:#38bdf8;
+        margin-bottom:15px;
+    }
+
+    ul{
+        padding-left:20px;
+    }
+
+    .btn{
+        display:inline-block;
+        margin-top:15px;
+        padding:10px 20px;
+        background:#38bdf8;
+        color:#000;
+        text-decoration:none;
+        border-radius:8px;
+        font-weight:bold;
+    }
+
+    footer{
+        text-align:center;
+        padding:20px;
+        color:#94a3b8;
+    }
+
+    #time{
+        color:#38bdf8;
+        font-weight:bold;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Mohamed Sidhan C.P</h1>
+    <p>Diploma Student in Electrical & Electronics Engineering</p>
+    <p id="time"></p>
+</header>
+
+<section>
+
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            Hello! I'm Mohamed Sidhan C.P from Thekkummuri, Tirur.
+            I completed my higher secondary education in Commerce from
+            GBHSS Tirur and currently pursuing a Diploma in Electrical
+            and Electronics Engineering at SSM Polytechnic College.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Education</h2>
+        <ul>
+            <li>Higher Secondary (Commerce) - GBHSS Tirur</li>
+            <li>Diploma in Electrical & Electronics Engineering - SSM Polytechnic College</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Skills</h2>
+        <ul>
+            <li>Electrical Fundamentals</li>
+            <li>Problem Solving</li>
+            <li>Communication Skills</li>
+            <li>Teamwork</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Hobbies</h2>
+        <ul>
+            <li>Playing Football ⚽</li>
+            <li>Listening to Music 🎵</li>
+            <li>Reading Books 📚</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Career Goal</h2>
+        <p>
+            My ambition is to become a successful Electrical Engineer
+            and contribute innovative solutions to the electrical industry.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Email: mhdsidhan13@gmail.com</p>
+        <p>Phone: 9074497588</p>
+        <a href="mailto:mhdsidhan13@gmail.com" class="btn">Contact Me</a>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Mohamed Sidhan C.P | Portfolio Website
+</footer>
+
+<script>
+function updateTime(){
+    const now = new Date();
+    document.getElementById("time").innerHTML =
+        "Current Time: " + now.toLocaleString();
+}
+updateTime();
+setInterval(updateTime,1000);
+</script>
+
+</body>
+</html>
